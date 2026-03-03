@@ -1,0 +1,126 @@
+body{
+    margin:0;
+    font-family: serif;
+    background:#e6d6c4;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 70px;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:18px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#6b1e1e;
+    font-size:16px;
+}
+
+.login-btn{
+    background:#6b1e1e;
+    color:white;
+    padding:7px 18px;
+    border-radius:4px;
+}
+
+/* ================= HERO ================= */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 80px;
+}
+
+.hero-left{
+    max-width:520px;
+}
+
+.hero-left h1{
+    color:#6b1e1e;
+    font-size:62px;
+    line-height:1.05;
+    margin:0;
+}
+
+.hero-left span{
+    font-size:28px;
+    margin-left:15px;
+}
+
+.hero-img{
+    width:420px;
+}
+
+/* ================= MIDDLE ================= */
+.middle{
+    background:#6b1e1e;
+    color:white;
+    padding:65px 80px;
+    font-size:24px;
+    line-height:1.6;
+}
+
+.middle small{
+    display:block;
+    margin-top:30px;
+    font-size:16px;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    background:#eee;
+    padding:25px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-col{
+    font-size:14px;
+}
+
+.footer-menu{
+    line-height:1.8;
+}
+
+.stars{
+    color:#ffc400;
+    font-size:22px;
+}
+
+.social{
+    text-align:right;
+}
+
+.social span{
+    font-size:22px;
+    margin-left:12px;
+}
+.register-link{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+}
+
+.register-link a{
+    color:#151A23;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.register-link a:hover{
+    text-decoration:underline;
+}
